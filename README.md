@@ -1,74 +1,133 @@
-# 💫 Hi 👋, I'm Nagendra Akinepelly  
-**Final-Year ECE Student || MERN Stack Developer || Backend Enthusiast || Embedded Systems Engineer from India 🇮🇳**
+# ⚡ Hi 👋, I'm Nagendra Akinepelly
 
-Email Me 👉 ✉️ **nagendraakinepelly@gmail.com** For Collaboration / Projects / Opportunities 🚀  
+**PCB Design Engineer || Hardware Design Engineer || Electronics & Embedded Systems Enthusiast 🇮🇳**
 
-- 🔭 **I’m currently working on:** Full-Stack MERN Applications & Backend API Development  
-- 🌱 **I’m currently learning:** Advanced Backend Development, React.js & System Design Basics  
-- 👯 **I’m looking to collaborate on:** MERN Stack Projects, REST API Based Applications, Embedded/IoT Systems  
-- 🤔 **I’m looking for help with:** Scalable Backend Architecture & Production-Level Systems  
-- 💬 **Ask me about:** MERN Stack, REST APIs, Embedded Systems, Microcontrollers, PCB Design  
-- 📫 **How to reach me:** nagendraakinepelly@gmail.com  
-- 😄 **Pronouns:** He/Him  
-- ⚡ **Fun fact:** I build both software systems and hardware circuits — from REST APIs to regulated power supplies ⚡🚀  
+📧 **Email:** [nagendraakinepelly@gmail.com](mailto\:nagendraakinepelly@gmail.com)
+🤝 Open to: PCB Design Opportunities | Hardware Design Projects | Electronics Collaboration
 
----
-
-## 🔗 Connect With Me  
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nagendra%20Akinepelly-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/nagendra-akinepelly-8a602227b)  
-[![GitHub](https://img.shields.io/badge/GitHub-Nagendra--akinepelly123-black?logo=github&logoColor=white)](https://github.com/Nagendra-akinepelly123)  
-
----
-<!-- Snake Game Repo View -->
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
-
-## 🚀 Featured Projects  
-
-### 🌍 WanderLust – Travel Accommodation Platform  
-Full-Stack platform inspired by Airbnb.  
-**Tech Stack:** Node.js, Express, MongoDB, EJS  
-🔗 Live: https://wanderlust-project-u7du.onrender.com/listings  
-🔗 GitHub: https://github.com/Nagendra-akinepelly123/wanderlust  
-
-### 💼 Job Portal Application  
-Backend recruitment platform with REST APIs & Swagger documentation.  
-**Tech Stack:** Node.js, Express.js, MongoDB  
-🔗 GitHub: https://github.com/Nagendra-akinepelly123/job-portal-app  
-
-### 🔥 Sensor-Based Gas Detection System  
-Arduino-based gas detection system with alert mechanism.  
-**Tech Stack:** Arduino, Embedded C, MQ-3 Sensor, LCD, Buzzer  
+- 🔭 **Currently working on:** Defence Electronics PCB Design and Hardware Development.
+- 🌱 **Currently learning:** Advanced PCB Layout Techniques, Signal Integrity, Power Integrity, High-Speed PCB Design and RF PCB Design.
+- 💼 **Professional Experience:** PCB Design Intern – Defence Electronics.
+- 👯 **Looking to collaborate on:** PCB Design, Embedded Systems, Hardware Development and Electronics Projects.
+- 🤔 **Interested in:** High-Speed Digital Design, Power Electronics, Signal Conditioning and Defence Electronics.
+- 💬 **Ask me about:** Schematic Design, PCB Layout, Component Selection, Power Supply Design, PCB Troubleshooting and Embedded Systems.
+- 📫 **Reach me at:** [nagendraakinepelly@gmail.com](mailto\:nagendraakinepelly@gmail.com)
+- ⚡ **Fun fact:** I enjoy transforming circuit requirements and block diagrams into functional PCB designs.
 
 ---
 
-# 💻 Tech Stack:
+## 🔗 Connect With Me
 
-### 🌐 Web & Backend
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript) ![NodeJS](https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) ![ExpressJS](https://img.shields.io/badge/express.js-000000?style=for-the-badge&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/mongodb-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white) ![React](https://img.shields.io/badge/react-learning-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![REST API](https://img.shields.io/badge/REST-API-blue?style=for-the-badge)
 
-### 🛠 Tools
-![Git](https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black) ![Render](https://img.shields.io/badge/render-46E3B7?style=for-the-badge)
 
-### ⚡ Embedded & Hardware
-![Arduino](https://img.shields.io/badge/arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white) ![Embedded C](https://img.shields.io/badge/Embedded%20C-blue?style=for-the-badge) ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge) ![Proteus](https://img.shields.io/badge/Proteus-Simulation-orange?style=for-the-badge)
 
 
 ---
 
-# 📊 GitHub Stats:
+## 👨‍💻 Professional Experience
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Nagendra-akinepelly123&theme=dark&hide_border=false&layout=compact)  
-![](https://github-readme-stats.vercel.app/api?username=Nagendra-akinepelly123&theme=dark&hide_border=false&include_all_commits=true&count_private=true)  
-![](https://github-readme-streak-stats.herokuapp.com/?user=Nagendra-akinepelly123&theme=dark&hide_border=false)  
+### ⚡ PCB Design Intern – Defence Electronics
+
+Working on schematic design, PCB layout, verification and fabrication activities for electronic control cards.
+
+**Key Responsibilities:**
+
+- Schematic design using reference designs and circuit requirements.
+- Component selection based on electrical specifications and application requirements.
+- Power supply analysis and voltage regulator selection.
+- PCB layout design from component placement to routing.
+- 2-Layer and 4-Layer PCB design.
+- Grounding strategies, power distribution and return current path considerations.
+- PCB design rule checks (DRC) and layout verification.
+- Gerber generation and fabrication documentation.
+- Vendor coordination and fabrication quotation evaluation.
+- Post-fabrication continuity checks and coordination with assembly and testing teams.
+
+**EDA Tools:** Cadence OrCAD Capture CIS | Cadence Allegro PCB Editor | KiCad
 
 ---
 
-### ✍️ Developer Quote  
-> "Consistency beats intensity. Build daily. Improve daily." 🚀  
+## 🚀 Electronics & Hardware Projects
+
+### ⚡ Defence Electronics – PCB Design Projects
+
+- 2-Layer and 4-Layer control card PCB designs.
+- Digital signal conditioning and voltage-level translation circuits.
+- Single-ended to differential signal conversion.
+- Power distribution and regulator selection.
+- PCB component placement, routing and fabrication preparation.
+
+*Note: Specific project details and schematics are not publicly disclosed where confidentiality applies.*
+
+### 🔥 Sensor-Based Gas Detection System
+
+Arduino-based gas detection system with an alert mechanism.
+
+**Technologies:** Arduino | Embedded C | MQ-3 Sensor | LCD | Buzzer
 
 ---
 
+## 💻 Technical Skills
+
+### 🔌 PCB Design & EDA Tools
+
+
+
+Orcad Capture , PCB editor , Capture CIS , LTspice simulation\
+
+
+### ⚙️ PCB & Hardware Design
+
+
+
+
+
+
+\
+
+
+### 🔋 Electronics & Embedded Systems
+
+- Analog and Digital Electronics
+- Power Electronics and Voltage Regulators
+- MOSFETs and Switching Circuits
+- Signal Conditioning
+- Differential Signaling (RS-422 principles)
+- Microcontrollers and Embedded C
+- Arduino-based Prototyping
+- Circuit Simulation and Troubleshooting
+
+### 🛠 Engineering Tools
+
+
+\
+
+
+---
+
+## 📚 Currently Exploring
+
+- High-Speed PCB Design Fundamentals
+- Signal Integrity and Power Integrity
+- Transmission Lines: Microstrip and Stripline
+- RF PCB Design Principles
+- EMI/EMC Design Considerations
+- IPC Standards and PCB Manufacturing Guidelines
+- MIL-Grade Electronics Design Considerations
+- Hardware Debugging and Circuit Analysis
+
+---
+
+## 📊 GitHub Stats
+
+
+
+
+
+---
+
+## ✍️ Engineering Mindset
+
+> "Great electronics engineering is not just about designing a circuit; it's about making the complete system reliable, efficient and manufacturable."
+
+⚡ Learning | Designing | Testing | Improving
